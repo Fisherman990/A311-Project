@@ -1,0 +1,6 @@
+﻿  CarFinder.cpp
+  csvReader.cpp
+  sort.cpp
+  Generating Code...
+D:\School\Data Structures\Exercise 4\CarFinder\CarFinder\sort.cpp(50,1): warning C4715: '`sortCars'::`2'::<lambda_1>::operator()': not all control paths return a value
+  CarFinder.vcxproj -> D:\School\Data Structures\Exercise 4\CarFinder\x64\Debug\CarFinder.exe
